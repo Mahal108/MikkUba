@@ -1,2 +1,0 @@
-# MikkUba
-Mikk uba
